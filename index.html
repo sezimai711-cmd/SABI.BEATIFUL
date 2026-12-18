@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+
+
+
+
+    <script src="./script.js"></script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SABI.BEAUTIFUL | Barbie Beauty Studio</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+:root {
+  --pink:#ff4fa3;
+  --hot:#f72585;
+  --light:#fff0f7;
+  --deep:#7b2450;
+  --ink:#55243d;
+  --shadow:0 18px 45px #d94e9340;
+}
+* {box-sizing:border-box;scroll-behavior:smooth}
+body {
+  margin:0;background:#fff8fc;color:var(--ink);
+  font-family:'DM Sans',sans-serif;overflow-x:hidden
+}
+button,input,select,textarea {font:inherit}
+button {cursor:pointer;border:0}
+a {color:inherit;text-decoration:none}
+
+header {
+  position:sticky;top:0;z-index:20;
+  background:#ffffffdf;backdrop-filter:blur(16px);
+  border-bottom:1px solid #ffd3e7;padding:13px 5%;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:20px
+}
+.logo {
+  font-family:'Playfair Display',serif;font-size:25px;
+  font-weight:800;color:var(--hot);letter-spacing:1px
+}
+.logo span {
+  display:block;font:700 9px 'DM Sans';
+  letter-spacing:4px;color:#a44b75;text-align:center
+}
+nav {display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav a {font-size:13px;font-weight:700;color:#7a4660}
+nav a:hover {color:var(--hot)}
+
+.btn {
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:8px;padding:13px 21px;border-radius:30px;color:white;
+  background:linear-gradient(135deg,#ff78ba,#ed2384);
+  box-shadow:0 9px 20px #ed238455;font-weight:800;
+  transition:.25s;cursor:pointer
+}
+.btn:hover {transform:translateY(-3px)}
+.btn.secondary {
+  background:white;color:var(--hot);
+  border:1px solid #ffc1dc;box-shadow:none
+}
+.btn.small {padding:9px 14px;font-size:12px}
+
+.hero {
+  padding:75px 7% 65px;
+  display:grid;grid-template-columns:1.05fr .95fr;
+  align-items:center;gap:40px;min-height:570px;
+  background:radial-gradient(circle at 75% 35%,#ffd4e9 0,transparent 35%),
+  linear-gradient(120deg,#fff4fa,#ffe2f0)
+}
+.eyebrow {
+  display:inline-block;background:white;color:#d52d83;
+  border:1px solid #ffc2dd;padding:8px 15px;
+  border-radius:30px;font-size:12px;font-weight:800;
+  letter-spacing:1px
+}
+h1,h2,h3 {font-family:'Playfair Display',serif}
+h1 {font-size:clamp(42px,6vw,75px);line-height:1.02;margin:18px 0;color:#76264e}
+h1 em {font-style:normal;color:var(--hot);text-shadow:2px 4px 0 #ffc4df}
+.hero p {max-width:510px;line-height:1.8;color:#89566e}
+.hero-actions {display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.hero-art {position:relative;min-height:430px;display:grid;place-items:center}
+.orbit {
+  width:min(390px,80vw);height:min(390px,80vw);
+  border-radius:45% 55% 50% 50%;
+  background:linear-gradient(145deg,#ffb5d8,#ff5ca9 55%,#d92680);
+  box-shadow:inset 15px 15px 35px #fff8,
+  inset -18px -20px 35px #a90e5b55,0 35px 55px #e84d9850;
+  transform:rotate(-8deg);display:grid;place-items:center;
+  position:relative;animation:float 5s ease-in-out infinite
+}
+.orbit:before {
+  content:"";position:absolute;inset:22px;
+  border:2px solid #ffffff9c;border-radius:inherit
+}
+.hero-photo {
+  width:73%;height:78%;object-fit:cover;
+  border-radius:48% 48% 35% 35%;border:8px solid #fff;
+  box-shadow:0 20px 35px #a51b5a55;transform:rotate(8deg)
+}
+.floating {
+  position:absolute;background:#fff;border-radius:18px;
+  padding:13px 17px;box-shadow:var(--shadow);
+  font-weight:800;color:#a52b69;animation:float 4s ease-in-out infinite
+}
+.f1 {top:35px;right:0}
+.f2 {bottom:35px;left:0;animation-delay:1s}
+@keyframes float {50%{transform:translateY(-12px) rotate(-5deg)}}
+
+section {padding:75px 7%}
+.section-head {text-align:center;margin:0 auto 35px;max-width:650px}
+.kicker {color:#ed4b99;text-transform:uppercase;letter-spacing:3px;font-size:11px;font-weight:800}
+h2 {font-size:clamp(30px,4vw,45px);color:#76264e;margin:9px 0}
+.section-head p {line-height:1.7;color:#95677d}
+.grid {display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card {
+  background:#fff;border:1px solid #ffe0ed;border-radius:24px;
+  overflow:hidden;box-shadow:0 12px 30px #c8498b13;transition:.25s
+}
+.card:hover {transform:translateY(-7px);box-shadow:var(--shadow)}
+.card img {width:100%;height:185px;object-fit:cover}
+.card-body {padding:18px}
+.card h3 {margin:0 0 8px;font-size:21px}
+.card p {color:#986b80;font-size:13px;line-height:1.6;min-height:42px}
+.price {font-weight:800;color:#e62f8b}
+.soft {background:linear-gradient(130deg,#fff0f7,#ffe2ef)}
+.split {display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.compare {
+  position:relative;border-radius:25px;overflow:hidden;
+  box-shadow:var(--shadow);height:350px;background:#ffd5e8
+}
+.compare img {width:100%;height:100%;object-fit:cover}
+.compare .tag {
+  position:absolute;top:15px;left:15px;background:#fff;
+  padding:8px 13px;border-radius:20px;font-size:12px;font-weight:800
+}
+.compare-note {background:white;border-radius:24px;padding:30px;box-shadow:var(--shadow)}
+.compare-note p {line-height:1.8;color:#8e6278}
+
+form {display:grid;gap:12px}
+input,select,textarea {
+  width:100%;padding:14px 15px;border:1px solid #f4c5da;
+  border-radius:13px;background:#fff;color:var(--ink);outline:none
+}
+input:focus,select:focus,textarea:focus {
+  border-color:var(--pink);box-shadow:0 0 0 3px #ff4fa31c
+}
+label {font-size:12px;font-weight:800;color:#92536f}
+.field {display:grid;gap:6px}
+.note {font-size:12px;color:#a07589;line-height:1.6}
+.booking-wrap {display:grid;grid-template-columns:1fr .8fr;gap:25px;align-items:start}
+.panel {
+  background:white;border:1px solid #ffe0ed;border-radius:25px;
+  padding:26px;box-shadow:var(--shadow)
+}
+.panel h3 {font-size:25px;margin:0 0 17px}
+.slot-list {display:flex;flex-wrap:wrap;gap:8px}
+.slot {
+  padding:9px 13px;border:1px solid #f2bfd6;
+  background:#fff6fa;border-radius:20px;color:#9a4b70;
+  font-weight:700;font-size:12px
+}
+.slot.selected {background:var(--hot);color:#fff}
+.slot:disabled {opacity:.35;cursor:not-allowed;text-decoration:line-through}
+
+.vip-box {
+  background:linear-gradient(125deg,#852b59,#e83e91 65%,#ff9cc9);
+  border-radius:30px;padding:38px;color:#fff;
+  box-shadow:0 25px 45px #b72e7440;position:relative;overflow:hidden
+}
+.vip-box:after {
+  content:"✦";position:absolute;font-size:180px;
+  right:20px;top:-55px;color:#ffffff25
+}
+.vip-box h2 {color:white}
+.vip-box p {max-width:550px;line-height:1.7;color:#ffe8f2}
+.vip-levels {display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}
+.level {
+  background:#ffffff20;border:1px solid #ffffff70;
+  padding:12px 16px;border-radius:14px;font-weight:800
+}
+
+.assistant {
+  background:#fff;border:1px solid #ffd6e8;border-radius:25px;
+  box-shadow:var(--shadow);overflow:hidden;max-width:760px;margin:auto
+}
+.chat-head {background:linear-gradient(110deg,#f94b9c,#b62d76);padding:18px;color:#fff;font-weight:800}
+.chat-log {height:240px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:10px}
+.bubble {max-width:85%;padding:12px 15px;border-radius:17px;background:#fff0f7;color:#77435c;font-size:13px;line-height:1.6}
+.bubble.user {align-self:flex-end;background:#f34b9b;color:white}
+.chat-controls {display:flex;gap:8px;padding:12px;border-top:1px solid #ffe0ed}
+.chat-controls input {flex:1}
+.review {padding:22px}
+.stars {color:#ffb72e;letter-spacing:3px;font-size:18px}
+.review p {line-height:1.6;color:#91667b}
+
+.gift {
+  background:linear-gradient(135deg,#ffe4f0,#fff);
+  border:1px solid #ffc7df;border-radius:25px;
+  padding:27px;box-shadow:var(--shadow)
+}
+.gift-preview {
+  background:linear-gradient(130deg,#ff70b4,#bd2c7c);
+  border-radius:20px;color:#fff;padding:22px;margin-bottom:18px;
+  min-height:150px;display:flex;flex-direction:column;
+  justify-content:space-between;box-shadow:inset 0 0 30px #fff3
+}
+.gift-preview strong {font-family:'Playfair Display';font-size:25px}
+.qr-area {text-align:center;background:white;border:1px dashed #efa9ca;border-radius:20px;padding:20px}
+#qrcode {display:flex;justify-content:center;margin:15px auto}
+#qrcode img,#qrcode canvas {margin:auto}
+
+.admin {display:none}
+.admin table {width:100%;border-collapse:collapse;font-size:12px}
+.admin th,.admin td {padding:11px;border-bottom:1px solid #ffe0ed;text-align:left}
+.admin th {color:#bd367d}
+.stat-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.stat {background:#fff1f7;border-radius:15px;padding:15px}
+.stat strong {font-size:25px;color:#d92f86;display:block}
+footer {background:#632244;color:white;text-align:center;padding:40px 7%}
+footer .logo {color:#ff9ac9}
+.toast {
+  position:fixed;bottom:20px;left:50%;transform:translateX(-50%);
+  background:#632244;color:white;padding:13px 20px;
+  border-radius:30px;box-shadow:var(--shadow);
+  display:none;z-index:50;font-size:13px
+}
+@media(max-width:900px) {
+  .grid {grid-template-columns:repeat(2,1fr)}
+  .hero {grid-template-columns:1fr;text-align:center}
+  .hero p {margin:auto}
+  .hero-actions {justify-content:center}
+  .hero-art {min-height:360px}
+  .booking-wrap,.split {grid-template-columns:1fr}
+}
+@media(max-width:600px) {
+  header {flex-direction:column}
+  nav {justify-content:center;gap:10px}
+  nav a {font-size:11px}
+  .grid {grid-template-columns:1fr}
+  .hero {padding-top:45px}
+  .hero-art {min-height:300px}
+  .orbit {width:280px;height:280px}
+  section {padding:55px 5%}
+  .panel {padding:18px}
+  .stat-grid {grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <a class="logo" href="#home">SABI.BEAUTIFUL
+    <span>BARBIE BEAUTY STUDIO</span>
+  </a>
+  <nav>
+    <a href="#services">Кызматтар</a>
+    <a href="#booking">Жазылуу</a>
+    <a href="#vip">VIP CLUB</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#reviews">Пикирлер</a>
+    <a href="#contact">Байланыш</a>
+  </nav>
+  <a class="btn small" href="#booking">♡ Брондоо</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <span class="eyebrow">✦ BEAUTY IS YOUR SUPERPOWER ✦</span>
+    <h1>Өзүңдүн<br><em>жылдызың</em> бол.</h1>
+    <p>SABI.BEAUTIFUL — сулуулукка, өзүнө кам көрүүгө жана өзгөчө маанайга арналган Barbie стилиндеги beauty мейкиндик.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#booking">Азыр жазылуу ♡</a>
+      <a class="btn secondary" href="#services">Кызматтарды көрүү</a>
+    </div>
+  </div>
+  <div class="hero-art">
+    <div class="orbit">
+      <img class="hero-photo" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900" alt="Beauty studio">
+    </div>
+    <div class="floating f1">💗 Feel fabulous</div>
+    <div class="floating f2">✦ Your beauty moment</div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="section-head">
+    <div class="kicker">Our services</div>
+    <h2>Сага арналган сулуулук</h2>
+    <p>Өзүңө жаккан кызматты танда. Баалар үлгү катары көрсөтүлгөн.</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=700" alt="Маникюр">
+      <div class="card-body"><h3>Маникюр</h3><p>Тыкан форма, кам көрүү жана стилдүү дизайн.</p><div class="price">800 сомдон</div></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=700" alt="Педикюр">
+      <div class="card-body"><h3>Педикюр</h3><p>Өзүңдү эркелетип, бутка кам көр.</p><div class="price">1 200 сомдон</div></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700" alt="Каш">
+      <div class="card-body"><h3>Каш жасалгалоо</h3><p>Сага жарашкан форма жана боёо.</p><div class="price">500 сомдон</div></div>
+    </article>
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700" alt="Макияж">
+      <div class="card-body"><h3>Макияж</h3><p>Күндүзгү жана майрамдык образ.</p><div class="price">1 800 сомдон</div></div>
+    </article>
+  </div>
+</section>
+
+<section class="soft" id="gallery">
+  <div class="section-head">
+    <div class="kicker">Transformation</div>
+    <h2>Before / After</h2>
+    <p>Бул жерге салондун өзүнүн уруксат берилген «чейин жана кийин» сүрөттөрүн жайгаштыр.</p>
+  </div>
+  <div class="split">
+    <div class="compare">
+      <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=900" alt="Beauty result">
+      <span class="tag">AFTER ✨</span>
+    </div>
+    <div class="compare-note">
+      <span class="kicker">Your glow-up</span>
+      <h2>Ар бир майда деталь маанилүү</h2>
+      <p>Бул бөлүмгө салондун өзүнүн сүрөттөрүн жайгаштыр. Кардардын сүрөтүн жарыялоодон мурда уруксат ал.</p>
+      <a class="btn" href="#booking">Өзгөрүүнү башта ♡</a>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="section-head">
+    <div class="kicker">Smart booking</div>
+    <h2>Онлайн жазылуу</h2>
+    <p>Кызматты, адисти, күндү жана бош убакытты танда.</p>
+  </div>
+  <div class="booking-wrap">
+    <div class="panel">
+      <h3>♡ Брондоо формасы</h3>
+      <form id="bookingForm">
+        <div class="field"><label>Аты-жөнү</label><input id="clientName" required placeholder="Атыңызды жазыңыз"></div>
+        <div class="field"><label>Телефон</label><input id="clientPhone" required type="tel" placeholder="+996 ..."></div>
+        <div class="field"><label>Кызмат</label>
+          <select id="service" required>
+            <option value="">Кызматты тандаңыз</option>
+            <option>Маникюр</option><option>Педикюр</option>
+            <option>Каш жасалгалоо</option><option>Макияж</option>
+          </select>
+        </div>
+        <div class="field"><label>Адис</label>
+          <select id="master">
+            <option>Биринчи бош адис</option><option>Алина</option>
+            <option>Сабина</option><option>Айдана</option>
+          </select>
+        </div>
+        <div class="field"><label>Күн</label><input id="date" type="date" required></div>
+        <div class="field">
+          <label>Бош убакытты танда</label>
+          <div class="slot-list" id="slots"></div>
+          <input id="time" type="hidden" required>
+        </div>
+        <button class="btn" type="submit">Брондоону ырастоо ♡</button>
+        <p class="note">Демо режим: брондоолор ушул браузердин сактагычында сакталат. Чыныгы салонго туташтыруу үчүн сервер жана маалымат базасы керек.</p>
+      </form>
+    </div>
+    <div class="panel">
+      <h3>Брондоо кандай иштейт?</h3>
+      <p class="note">1. Кызматты жана адисти танда.</p>
+      <p class="note">2. Күнүңдү белгилеп, бош убакытты бас.</p>
+      <p class="note">3. Маалыматыңды жөнөтүп, брондоо кодун ал.</p>
+      <div class="qr-area" style="margin-top:22px">
+        <strong>Сенин брондоо QR-кодуң</strong>
+        <div id="qrcode"><span class="note">Брондоодон кийин QR-код чыгат</span></div>
+        <p class="note" id="bookingCode">QR-код брондоо ырасталгандан кийин түзүлөт.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="vip">
+  <div class="vip-box">
+    <div class="kicker" style="color:#ffe2f0">SABI BEAUTY REWARDS</div>
+    <h2>VIP CLUB — сен өзгөчөсүң!</h2>
+    <p>Ар бир сапарыңда упай топто. Упайларыңды кийинки кызматка арзандатуу катары колдон. Упайлар бул демо версияда ушул түзмөктө сакталат.</p>
+    <div class="vip-levels">
+      <div class="level">♡ SILVER · 0+</div>
+      <div class="level">✦ GOLD · 300+</div>
+      <div class="level">👑 DIAMOND · 800+</div>
+    </div>
+    <a href="#booking" class="btn secondary" style="margin-top:22px">VIP болуу</a>
+  </div>
+</section>
+
+<section class="soft" id="assistant">
+  <div class="section-head">
+    <div class="kicker">Beauty assistant</div>
+    <h2>AI Beauty Assistant ✨</h2>
+    <p>Бул версия даяр жооптор менен иштеген демо жардамчы. Онлайн AI кызматына туташкан эмес.</p>
+  </div>
+  <div class="assistant">
+    <div class="chat-head">💗 SABI Beauty Bot <span style="float:right">ONLINE DEMO</span></div>
+    <div class="chat-log" id="chatLog">
+      <div class="bubble">Салам! Мен SABI Beauty Assistantмин. Кандай кызмат издеп жатасың? Маникюр, макияж, каш же педикюр жөнүндө сурасаң болот. ♡</div>
+    </div>
+    <div class="chat-controls">
+      <input id="chatInput" placeholder="Сурооңду жаз...">
+      <button class="btn" id="sendChat">Жөнөтүү</button>
+    </div>
+  </div>
+</section>
+
+<section id="gift">
+  <div class="section-head">
+    <div class="kicker">A little gift</div>
+    <h2>Электрондук Gift Card</h2>
+    <p>Жакын адамыңа сулуулук белегин тартуула.</p>
+  </div>
+  <div class="split">
+    <div class="gift">
+      <div class="gift-preview">
+        <span>SABI.BEAUTIFUL · GIFT CARD</span>
+        <strong id="giftAmountPreview">2 000 сом</strong>
+        <span>FOR SOMEONE SPECIAL ♡</span>
+      </div>
+      <form id="giftForm">
+        <div class="field"><label>Сертификат суммасы</label>
+          <select id="giftAmount">
+            <option value="1000">1 000 сом</option>
+            <option value="2000" selected>2 000 сом</option>
+            <option value="3000">3 000 сом</option>
+            <option value="5000">5 000 сом</option>
+          </select>
+        </div>
+        <div class="field"><label>Кимге арналган?</label><input id="giftTo" placeholder="Алуучунун аты"></div>
+        <button class="btn" type="submit">Демо сертификат түзүү</button>
+      </form>
+      <p class="note">Бул электрондук үлгү. Төлөм кабыл алынбайт.</p>
+    </div>
+    <div class="panel">
+      <h3>Сертификаттын артыкчылыгы</h3>
+      <p class="note">♡ Белек катары жөнөтүүгө ыңгайлуу.</p>
+      <p class="note">♡ Ар кандай сумманы тандаса болот.</p>
+      <p class="note">♡ Чыныгы төлөм жана колдонуу шарттарын салон бекитиши керек.</p>
+      <div id="giftResult" class="note" style="margin-top:15px"></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="section-head">
+    <div class="kicker">Love notes</div>
+    <h2>Кардарлардын пикирлери</h2>
+    <p>Демо пикирлер. Реалдуу кардарлардын пикирлерин уруксат менен алмаштыр.</p>
+  </div>
+  <div class="grid" id="reviewList">
+    <article class="card review"><div class="stars">★★★★★</div><h3>Айпери</h3><p>«Абдан жагымдуу атмосфера, кызмат көрсөтүү сонун!»</p></article>
+    <article class="card review"><div class="stars">★★★★★</div><h3>Мээрим</h3><p>«Дизайн жакты, сөзсүз кайра келем.»</p></article>
+    <article class="card review"><div class="stars">★★★★★</div><h3>Нурайым</h3><p>«Өзүмө кам көргөнгө сонун жер.»</p></article>
+  </div>
+  <div class="panel" style="max-width:600px;margin:25px auto 0">
+    <h3>Пикир калтыруу</h3>
+    <form id="reviewForm">
+      <input id="reviewName" required placeholder="Атыңыз">
+      <select id="reviewStars">
+        <option value="5">★★★★★ — 5</option>
+        <option value="4">★★★★ — 4</option>
+        <option value="3">★★★ — 3</option>
+        <option value="2">★★ — 2</option>
+        <option value="1">★ — 1</option>
+      </select>
+      <textarea id="reviewText" required placeholder="Пикириңиз..." rows="3"></textarea>
+      <button class="btn">Пикир жөнөтүү</button>
+    </form>
+  </div>
+</section>
+
+<section class="soft" id="admin">
+  <div class="section-head">
+    <div class="kicker">Studio management</div>
+    <h2>Admin Dashboard</h2>
+    <p>Админ бөлүмү демонстрация үчүн. Пароль: <b>1234</b>. Чыныгы сайтка коопсуз сервердик авторизация керек.</p>
+  </div>
+  <div class="panel" style="max-width:850px;margin:auto">
+    <div id="adminLogin">
+      <h3>Админге кирүү</h3>
+      <form id="loginForm">
+        <input id="adminPass" type="password" placeholder="Админ паролу" required>
+        <button class="btn">Кирүү</button>
+      </form>
+    </div>
+    <div class="admin" id="adminPanel">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <h3>Dashboard</h3>
+        <button class="btn secondary small" id="logout">Чыгуу</button>
+      </div>
+      <div class="stat-grid">
+        <div class="stat"><span class="note">Брондоолор</span><strong id="statBookings">0</strong></div>
+        <div class="stat"><span class="note">Пикирлер</span><strong id="statReviews">0</strong></div>
+        <div class="stat"><span class="note">Орточо рейтинг</span><strong id="statRating">—</strong></div>
+      </div>
+      <h3>Брондоолор</h3>
+      <div style="overflow-x:auto">
+        <table>
+          <thead><tr><th>Кардар</th><th>Кызмат</th><th>Күн</th><th>Убакыт</th><th>Статус</th><th></th></tr></thead>
+          <tbody id="bookingRows"></tbody>
+        </table>
+      </div>
+      <button class="btn small" id="exportCsv" style="margin-top:15px">CSV жүктөө</button>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head">
+    <div class="kicker">Find us</div>
+    <h2>Бизди тап</h2>
+    <p>Сени SABI.BEAUTIFUL салонунда күтөбүз!</p>
+  </div>
+  <div class="panel" style="max-width:700px;margin:auto;text-align:center">
+    <h3>📍 Ак-Кеме, 2-этаж, 4-бутік</h3>
+    <p class="note">Иш убактысы: 10:00–19:00. Даректи жана графикти салондун чыныгы маалыматына ылайык жаңырт.</p>
+    <p>Instagram: <b>@sabi.beautiful</b></p>
+    <a class="btn" href="#booking">Жазылуу ♡</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="logo">SABI.BEAUTIFUL</div>
+  <p>Сулуулук — өзүңө болгон сүйүүдөн башталат ♡</p>
+  <small>© 2026 SABI.BEAUTIFUL · Demo website</small>
+</footer>
+<div class="toast" id="toast"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+
+const get = (key, def=[]) => {
+  try { return JSON.parse(localStorage.getItem(key)) || def; }
+  catch(e) { return def; }
+};
+const save = (key,val) => localStorage.setItem(key,JSON.stringify(val));
+
+function toast(msg) {
+  $('toast').textContent=msg;
+  $('toast').style.display='block';
+  setTimeout(()=>$('toast').style.display='none',3000);
+}
+
+const today = new Date();
+$('date').min = new Date(today.getTime()-today.getTimezoneOffset()*60000)
+  .toISOString().split('T')[0];
+
+const allSlots = [
+  '10:00','10:45','11:30','12:15','13:00','14:00',
+  '14:45','15:30','16:15','17:00','17:45','18:30'
+];
+
+function renderSlots() {
+  const date=$('date').value;
+  const bookings=get('sabiBookings');
+  $('slots').innerHTML='';
+  $('time').value='';
+
+  allSlots.forEach(t=>{
+    const busy=bookings.some(b=>b.date===date&&b.time===t&&b.status!=='Отменено');
+    const btn=document.createElement('button');
+    btn.type='button';
+    btn.className='slot';
+    btn.textContent=t;
+    btn.disabled=!date||busy;
+    btn.onclick=()=>{
+      document.querySelectorAll('.slot').forEach(x=>x.classList.remove('selected'));
+      btn.classList.add('selected');
+      $('time').value=t;
+    };
+    $('slots').appendChild(btn);
+  });
+}
+$('date').addEventListener('change',renderSlots);
+renderSlots();
+
+$('bookingForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  if(!$('time').value) {
+    toast('Алгач бош убакытты тандаңыз');
+    return;
+  }
+
+  const booking={
+    id:'SABI-'+Date.now().toString().slice(-7),
+    name:$('clientName').value,
+    phone:$('clientPhone').value,
+    service:$('service').value,
+    master:$('master').value,
+    date:$('date').value,
+    time:$('time').value,
+    status:'Күтүүдө'
+  };
+
+  const bookings=get('sabiBookings');
+  bookings.push(booking);
+  save('sabiBookings',bookings);
+
+  $('bookingCode').textContent='Брондоо коду: '+booking.id;
+  $('qrcode').innerHTML='';
+
+  if(window.QRCode) {
+    new QRCode($('qrcode'),{
+      text:JSON.stringify({
+        code:booking.id,date:booking.date,time:booking.time
+      }),
+      width:150,height:150,
+      colorDark:'#7b2450',colorLight:'#ffffff'
+    });
+  } else {
+    $('qrcode').textContent='QR-код үчүн интернет байланышын текшериңиз.';
+  }
+
+  $('bookingForm').reset();
+  renderSlots();
+  toast('Брондоо сакталды! Код: '+booking.id);
+  renderAdmin();
+});
+
+$('giftAmount').addEventListener('change',()=>{
+  $('giftAmountPreview').textContent=
+    Number($('giftAmount').value).toLocaleString('ru-RU')+' сом';
+});
+
+$('giftForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const code='GIFT-'+Math.random().toString(36).slice(2,8).toUpperCase();
+  $('giftResult').innerHTML=
+    '<b>Сертификат түзүлдү: '+code+'</b><br>'+
+    'Алуучу: '+escapeHtml($('giftTo').value||'Көрсөтүлгөн эмес')+
+    '<br>Суммасы: '+Number($('giftAmount').value).toLocaleString('ru-RU')+
+    ' сом<br><span>Демо сертификат — төлөм алынган жок.</span>';
+  toast('Демо Gift Card даяр!');
+});
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g,c=>({
+    '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'
+  }[c]));
+}
+
+function botReply(text) {
+  const t=text.toLowerCase();
+
+  if(t.includes('маник')) return 'Маникюр 800 сомдон башталат. Классикалык же дизайн менен вариантты тандасаң болот. Так бааны салон менен такта. 💅';
+  if(t.includes('педик')) return 'Педикюр 1 200 сомдон. Онлайн жазылуу бөлүмүнөн убакыт тандасаң болот. ♡';
+  if(t.includes('каш')) return 'Каш жасалгалоо 500 сомдон башталат. Адис менен өзүңө ылайыктуу форманы кеңешип ал.';
+  if(t.includes('макияж')) return 'Макияж 1 800 сомдон. Күндүзгү же майрамдык образды тандасаң болот. ✨';
+  if(t.includes('баа')||t.includes('сом')) return 'Кызматтардын баштапкы баалары: маникюр 800, педикюр 1 200, каш 500, макияж 1 800 сомдон. Баалар өзгөрүшү мүмкүн.';
+  if(t.includes('дарек')||t.includes('кайда')) return 'Биздин дарек: Ак-Кеме, 2-этаж, 4-бутік. 📍';
+  if(t.includes('жазыл')||t.includes('брон')) return 'Жазылуу үчүн «Онлайн жазылуу» бөлүмүнө өтүп, кызматты, күндү жана бош убакытты танда. 💗';
+
+  return 'Сурооң үчүн рахмат! Кызматтар: маникюр, педикюр, каш жасалгалоо жана макияж. Баа, дарек же жазылуу тууралуу сурасаң болот. ♡';
+}
+
+function addChat(text,who) {
+  const d=document.createElement('div');
+  d.className='bubble '+(who==='user'?'user':'');
+  d.textContent=text;
+  $('chatLog').appendChild(d);
+  $('chatLog').scrollTop=$('chatLog').scrollHeight;
+}
+
+function sendChat() {
+  const v=$('chatInput').value.trim();
+  if(!v) return;
+  addChat(v,'user');
+  $('chatInput').value='';
+  setTimeout(()=>addChat(botReply(v),'bot'),250);
+}
+
+$('sendChat').onclick=sendChat;
+$('chatInput').addEventListener('keydown',e=>{
+  if(e.key==='Enter') sendChat();
+});
+
+$('reviewForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const reviews=get('sabiReviews');
+  reviews.push({
+    name:$('reviewName').value,
+    stars:Number($('reviewStars').value),
+    text:$('reviewText').value
+  });
+  save('sabiReviews',reviews);
+  renderReviews();
+  e.target.reset();
+  toast('Пикириң сакталды, рахмат!');
+});
+
+function renderReviews() {
+  const base=[
+    {name:'Айпери',stars:5,text:'Абдан жагымдуу атмосфера, кызмат көрсөтүү сонун!'},
+    {name:'Мээрим',stars:5,text:'Дизайн жакты, сөзсүз кайра келем.'},
+    {name:'Нурайым',stars:5,text:'Өзүмө кам көргөнгө сонун жер.'}
+  ];
+  const all=base.concat(get('sabiReviews'));
+
+  $('reviewList').innerHTML=all.map(r=>
+    '<article class="card review">'+
+    '<div class="stars">'+('★'.repeat(r.stars))+
+    '☆'.repeat(5-r.stars)+'</div>'+
+    '<h3>'+escapeHtml(r.name)+'</h3>'+
+    '<p>'+escapeHtml(r.text)+'</p></article>'
+  ).join('');
+}
+
+function renderAdmin() {
+  const b=get('sabiBookings');
+  const r=get('sabiReviews');
+
+  $('statBookings').textContent=b.length;
+  $('statReviews').textContent=r.length;
+  $('statRating').textContent=r.length
+    ?(r.reduce((a,x)=>a+x.stars,0)/r.length).toFixed(1)+'/5'
+    :'—';
+
+  $('bookingRows').innerHTML=b.map((x,i)=>
+    '<tr><td>'+escapeHtml(x.name)+'</td>'+
+    '<td>'+escapeHtml(x.service)+'</td>'+
+    '<td>'+escapeHtml(x.date)+'</td>'+
+    '<td>'+escapeHtml(x.time)+'</td>'+
+    '<td>'+escapeHtml(x.status)+'</td>'+
+    '<td><button class="btn small" onclick="cancelBooking('+i+')">Жокко чыгар</button></td></tr>'
+  ).join('')||'<tr><td colspan="6">Азырынча брондоо жок.</td></tr>';
+}
+
+window.cancelBooking=i=>{
+  const b=get('sabiBookings');
+  if(b[i]) {
+    b[i].status='Отменено';
+    save('sabiBookings',b);
+    renderAdmin();
+    renderSlots();
+    toast('Брондоо жокко чыгарылды');
+  }
+};
+
+$('loginForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  if($('adminPass').value==='1234') {
+    $('adminLogin').style.display='none';
+    $('adminPanel').style.display='block';
+    renderAdmin();
+  } else {
+    toast('Пароль туура эмес');
+  }
+});
+
+$('logout').onclick=()=>{
+  $('adminLogin').style.display='block';
+  $('adminPanel').style.display='none';
+  $('adminPass').value='';
+};
+
+$('exportCsv').onclick=()=>{
+  const b=get('sabiBookings');
+  const rows=[
+    ['Аты','Телефон','Кызмат','Адис','Күн','Убакыт','Статус'],
+    ...b.map(x=>[x.name,x.phone,x.service,x.master,x.date,x.time,x.status])
+  ];
+
+  const csv='\uFEFF'+rows.map(r=>
+    r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(';')
+  ).join('\n');
+
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(
+    new Blob([csv],{type:'text/csv;charset=utf-8'})
+  );
+  a.download='sabi-bookings.csv';
+  a.click();
+  URL.revokeObjectURL(a.href);
+};
+
+renderReviews();
+renderAdmin();
+</script>
+</body>
+</html>
+
+
+
